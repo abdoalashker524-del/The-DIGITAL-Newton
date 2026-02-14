@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>مختبر العلوم الذكي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 id="title">مختبر العلوم الذكي</h1>
+
+<button onclick="changeLang('ar')">العربية</button>
+<button onclick="changeLang('en')">English</button>
+
+<h3>تقدمك: <span id="progress">0</span></h3>
+
+<div class="experiment">
+  <h2>محاكاة الجاذبية</h2>
+
+  <canvas id="gravity"></canvas>
+
+  <button onclick="start()">ابدأ التجربة</button>
+  <button onclick="showQuiz()">اختبار</button>
+  <button onclick="explain()">شرح الذكاء الاصطناعي</button>
+</div>
+
+<p id="result">النتيجة</p>
+
+<script src="script.js"></script>
+<script src="quiz.js"></script>
+<script src="ai.js"></script>
+<script src="progress.js"></script>
+<script src="lang.js"></script>
+
+</body>
+</html>
